@@ -1,0 +1,4 @@
+name: nLoginDialog
+version: ${version}
+main: net.minevn.nlogindialog.NLoginDialogPlugin
+depends: [nLogin]
